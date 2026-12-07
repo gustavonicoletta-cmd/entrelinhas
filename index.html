@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#20251f"><meta name="description" content="Um pequeno espaço diário para escrever.">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icons/icon.svg"><link rel="stylesheet" href="./styles.css">
+<title>Entrelinhas — 15 minutos de escrita</title>
+</head>
+<body>
+<main class="app-shell">
+<header class="topbar"><div class="brand-mark">e.</div><div><p class="eyebrow">UM CADERNO DE ESCRITA</p><h1>Entrelinhas</h1></div><button id="installBtn" class="install-btn" hidden>Instalar</button></header>
+<section class="hero"><p class="eyebrow" id="todayLabel">SUA ESCRITA DE HOJE</p><h2 id="todayTitle">Um pouco todos os dias.</h2><p id="todayDescription" class="hero-copy">Quinze minutos. Sem obrigação de produzir algo brilhante.</p><div class="today-meta"><span class="time-pill">◷ 20h · 15 minutos</span><span id="todayType" class="type-pill">Observação</span></div><button id="startBtn" class="primary-btn">Começar a escrever <span>→</span></button></section>
+<section class="week-section"><div class="section-heading"><div><p class="eyebrow">RITMO DA SEMANA</p><h2>Um dia de cada vez</h2></div><div id="weekProgress" class="progress-count">0/5</div></div><div id="weekList" class="week-list"></div></section>
+<section class="editor-section" id="editorSection"><div class="section-heading"><div><p class="eyebrow">SEU CADERNO</p><h2 id="editorHeading">O que apareceu hoje?</h2></div><span class="save-state" id="saveState">Salvo neste celular</span></div><p id="promptText" class="prompt-text">Escreva sem editar. Se travar, descreva o que está diante de você.</p><textarea id="writingArea" placeholder="Comece por uma imagem, uma frase, uma lembrança..." rows="8"></textarea><div class="editor-actions"><button id="saveBtn" class="primary-btn">Guardar no caderno</button><button id="clearBtn" class="quiet-btn">Limpar</button></div></section>
+<section class="ideas-section"><div class="section-heading"><div><p class="eyebrow">CAPTURAS</p><h2>Ideias que não quero perder</h2></div></div><div class="idea-entry"><input id="ideaInput" type="text" maxlength="240" placeholder="Uma imagem, uma frase, uma inquietação..."><button id="addIdeaBtn" aria-label="Guardar ideia">+</button></div><div id="ideasList" class="ideas-list"></div></section>
+<footer><p>Não é preciso escrever bem hoje. É preciso apenas aparecer.</p><small>Seus textos ficam armazenados localmente neste aparelho.</small></footer>
+</main><script src="./app.js"></script>
+</body></html>
