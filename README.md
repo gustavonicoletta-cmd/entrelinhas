@@ -13,3 +13,5 @@ Os textos são armazenados localmente no navegador deste aparelho. Limpar os dad
 
 ## Notificações
 O service worker permite evoluir para push, mas lembretes confiáveis às 20h com o app fechado exigem serviço de push e rotina de envio no servidor. GitHub Pages sozinho não agenda notificações.
+
+Atualização de publicação
